@@ -5,7 +5,7 @@ It can analyze live camera input (on physical devices) or detect objects from ga
 
 ---
 
-### ✨ Features
+###  Features
 
 * On-device AI inference (fully offline)
 * Tiny YOLOv2 object detection with TensorFlow Lite
@@ -16,17 +16,18 @@ It can analyze live camera input (on physical devices) or detect objects from ga
 
 ---
 
-### 🛠 Tech Stack
+### Tech Stack
 
 **Flutter • TensorFlow Lite • Tiny YOLOv2 • Camera • Flutter TTS**
 
 ---
 
-### 🚀 Getting Started
+###  Getting Started
 
 ```bash
 flutter pub get
 flutter run
 ```
+
 
 
